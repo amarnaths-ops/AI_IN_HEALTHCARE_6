@@ -14,7 +14,6 @@ A complete PyTorch implementation of the U-Net architecture for binary image seg
 - [Training](#training)
 - [Evaluation](#evaluation)
 - [Results](#results)
-- [Key Features](#key-features)
 - [Dependencies](#dependencies)
 - [References](#references)
 
